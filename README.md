@@ -1,4 +1,10 @@
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,40:312E81,75:155E75,100:0F172A&height=180&section=header&text=Dulanga%20WanniArachchi&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=50" />
+</p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=40&lines=Software+Engineering;Full-Stack+Development;Data+Analytics+%26+Machine+Learning;Turning+Ideas+Into+Solutions" />
+</p>
 <h1 align="center">Hi, I'm Dulanga WanniArachchi 👋</h1>
 
 <h3 align="center">
