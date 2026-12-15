@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./tech-banner.svg" width="100%" alt="Animated developer banner"/>
+  <img src="./tech-banner-dulanga.svg" width="100%" alt="D.U.L.A.N.G.A"/>
 </p>
 
 <p align="center">
